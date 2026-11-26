@@ -4,262 +4,49 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Timofey Nosov</title>
+<meta name="description" content="Timofey Nosov — projects.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-  :root {
-    --ink: #111111;
-    --gray: #8a8a8a;
-    --pink: #d6296b;
-    --pink-pale: #e6a0ba;
-    --rule: #ececec;
-    --bg: #ffffff;
-  }
+  :root { --ink:#111; --gray:#8a8a8a; --pink:#d6296b; --pink-pale:#e6a0ba; --bg:#fff; }
   * { box-sizing: border-box; }
-  html, body {
-    margin: 0;
-    padding: 0;
-    background: var(--bg);
-    color: var(--ink);
-  }
-  body {
-    font-family: 'IBM Plex Mono', 'Courier New', monospace;
-    font-size: 13px;
-    line-height: 1.6;
-    -webkit-font-smoothing: antialiased;
-  }
-  a { color: inherit; }
-
-  .wrap {
-    max-width: 640px;
-    margin: 0 auto;
-    padding: 90px 24px 120px;
-  }
-
-  html { scroll-behavior: smooth; }
-  .nav {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 22px;
-    margin: 0 0 48px;
-    font-size: 11.5px;
-    font-weight: 600;
-    letter-spacing: 0.04em;
-    text-transform: uppercase;
-  }
-  .nav a { text-decoration: none; color: var(--gray); }
-  .nav a:hover { color: var(--pink); }
-  .section-label { scroll-margin-top: 24px; }
-  .wrap > .nav + .section-label { margin-top: 0; }
-
-  .section-label {
-    margin: 56px 0 6px;
-    font-size: 11.5px;
-    font-weight: 600;
-    letter-spacing: 0.04em;
-    text-transform: uppercase;
-    color: var(--pink);
-  }
-  .wrap > .section-label:first-child { margin-top: 0; }
-
-  .project {
-    padding: 14px 0;
-  }
-  .project:last-child { padding-bottom: 0; }
-
-  .project-head {
-    display: flex;
-    justify-content: space-between;
-    align-items: baseline;
-    flex-wrap: wrap;
-    gap: 2px 14px;
-  }
-  .project-title { font-size: 14px; font-weight: 700; margin: 0; }
-  .project-meta { color: var(--gray); font-size: 11.5px; white-space: nowrap; }
-  .project:has(.project-img) {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) 150px;
-    column-gap: 28px;
-    align-items: start;
-  }
-  .project:has(.project-img) > * { grid-column: 1; }
-  .project:has(.project-img) > .project-img {
-    grid-column: 2;
-    grid-row: 2 / span 2;
-    width: 150px;
-    height: auto;
-    margin: 4px 0 0;
-    display: block;
-  }
-  .project:has(.project-img) > .project-head { grid-column: 1 / -1; }
-  .project:has(.project-img) .project-desc { max-width: none; }
-  @media (max-width: 520px) {
-    .project:has(.project-img) { grid-template-columns: minmax(0, 1fr) 96px; column-gap: 16px; }
-    .project:has(.project-img) > .project-img { width: 96px; }
-  }
-  .project-links { margin: 2px 0 0; }
-  .project-links a { color: var(--pink-pale); text-decoration: none; }
-  .project-links a:hover { color: var(--pink); }
-  .project-desc { margin: 4px 0 0; max-width: 58ch; color: #333; }
-
-  footer {
-    margin-top: 72px;
-    padding-top: 24px;
-    font-size: 12px;
-    color: var(--gray);
-  }
-  footer a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--rule); }
-  footer a:hover { color: var(--pink); border-bottom-color: var(--pink); }
-
-  @media (max-width: 520px) {
-    .wrap { padding: 56px 18px 80px; }
-  }
+  html, body { margin:0; padding:0; background:var(--bg); color:var(--ink); }
+  body { font-family:'IBM Plex Mono','Courier New',monospace; font-size:13px; line-height:1.6; -webkit-font-smoothing:antialiased; }
+  .wrap { max-width:640px; margin:0 auto; padding:90px 24px 120px; }
+  .label { margin:0 0 28px; font-size:11.5px; font-weight:600; letter-spacing:.04em; text-transform:uppercase; color:var(--pink); }
+  .item { padding:14px 0; }
+  .item a { font-size:14px; font-weight:700; color:var(--ink); text-decoration:none; }
+  .item a:hover { color:var(--pink); }
+  .item p { margin:4px 0 0; max-width:58ch; color:#333; }
+  footer { margin-top:72px; font-size:12px; color:var(--gray); }
+  footer a { color:var(--ink); text-decoration:none; border-bottom:1px solid #ececec; }
+  footer a:hover { color:var(--pink); border-bottom-color:var(--pink); }
+  @media (max-width:520px) { .wrap { padding:56px 18px 80px; } }
 </style>
 </head>
 <body>
 <div class="wrap">
+  <p class="label">Timofey Nosov</p>
 
-  <nav class="nav">
-    <a href="#research">Research</a>
-    <a href="#art">Art</a>
-    <a href="#teaching">Teaching</a>
-    <a href="#engineering">Engineering</a>
-  </nav>
-
-  <p class="section-label" id="research">Research</p>
-
-  <div class="project">
-    <div class="project-head">
-      <p class="project-title">Water3D</p>
-      <p class="project-meta">2026–now</p>
-    </div>
-    <img class="project-img" src="img/water3d.jpg" alt="Aral Sea in 3D" width="640" height="462">
-    <p class="project-desc">Interactive 3D data maps of water systems and their ecological change. Includes the Aral Sea, built for Aral School with teenage co-authors from Karakalpakstan, the city of Balkhash with its reservoir, and the Tuyuksu glacier.</p>
-    <p class="project-links"><a href="https://www.aralschool.uz/en">program site</a> / <a href="https://timateus.github.io/kor3d/aral-sea">Aral</a> / <a href="https://timateus.github.io/kor3d/balqash-lake">Balqash</a> / <a href="https://timateus.github.io/kor3d/tuyuksu-glacier">Tuyuksu</a></p>
+  <div class="item">
+    <a href="https://invision.timnosov.com">invision.timnosov.com</a>
+    <p>Interactive 3D terrain maps for a design-thinking course on water in Central Asia.</p>
+  </div>
+  <div class="item">
+    <a href="https://water3d.timnosov.com">water3d.timnosov.com</a>
+    <p>Interactive 3D data maps of water systems and their ecological change, from the Aral Sea to the Tuyuksu glacier.</p>
+  </div>
+  <div class="item">
+    <a href="https://school.timnosov.com">school.timnosov.com</a>
+    <p>Online creative engineering course for teenagers: five weeks, five topics, and a project of your own.</p>
+  </div>
+  <div class="item">
+    <a href="https://archive.timnosov.com">archive.timnosov.com</a>
+    <p>Private archive of documents on contemporary art in Central Asia.</p>
   </div>
 
-  <div class="project">
-    <div class="project-head">
-      <p class="project-title">Revolutions and Revelations</p>
-      <p class="project-meta">2020–now</p>
-    </div>
-    <img class="project-img" src="img/revolutions-and-revelations.jpg" alt="Speculative cartography" width="640" height="527">
-    <p class="project-desc">Personal research blog on contemporary art, philosophy, technology, terraforming and Central Asia.</p>
-    <p class="project-links"><a href="https://t.me/revolutions_and_revelations">telegram</a></p>
-  </div>
-
-  <div class="project">
-    <div class="project-head">
-      <p class="project-title">Hydrofilter</p>
-      <p class="project-meta">2021</p>
-    </div>
-    <img class="project-img" src="img/hydrofilter.jpg" alt="Hydrofilter installation render" width="640" height="373">
-    <p class="project-desc">Art-science installation and public program on water politics and hydrofeminism, designed as a water filtration system and a watering hole for humans, animals, plants and technologies. Made with other artists and researchers during Hydra Laboratory.</p>
-    <p class="project-links"><a href="https://sevcableport.ru/ru/culture/laboratoriya-hydra">program site</a> / <a href="https://www.youtube.com/watch?v=qxBq5Xm_RXk">video</a></p>
-  </div>
-
-  <div class="project">
-    <div class="project-head">
-      <p class="project-title">The Terraforming &amp; Daleko</p>
-      <p class="project-meta">2020</p>
-    </div>
-    <img class="project-img" src="img/terraforming-daleko.jpg" alt="Daleko: A planetary plan for a viable future" width="640" height="468">
-    <p class="project-desc">Research program on planetary-scale design — cities, ecosystems, infrastructure — at the Strelka Institute. Its final project, Daleko, is a collection of illustrated science fiction stories on the role of waste in planetary metabolism, written with other artists and researchers.</p>
-    <p class="project-links"><a href="https://futurearchitectureplatform.org/projects/c735595e-50ae-47fc-a158-efd21923f31d/">daleko</a></p>
-  </div>
-
-  <p class="section-label" id="art">Art</p>
-
-  <div class="project">
-    <div class="project-head">
-      <p class="project-title">Esentai</p>
-      <p class="project-meta">2023</p>
-    </div>
-    <img class="project-img" src="img/esentai.jpg" alt="Esentai, film still" width="640" height="353">
-    <p class="project-desc">Personal video essay on water, memory and loss, interweaving everyday encounters with a river with archival footage and news reports. Directed, filmed and edited as part of the Video as Artistic Practice program.</p>
-  </div>
-
-  <p class="section-label" id="teaching">Teaching</p>
-
-  <div class="project">
-    <div class="project-head">
-      <p class="project-title">Robotics with an Artist</p>
-      <p class="project-meta">2025</p>
-    </div>
-    <p class="project-desc">Robotics course for teenagers at Tselinny Center of Contemporary Culture, four tracks — ecology, music, embodiment, urbanism.</p>
-    <p class="project-links"><a href="https://www.tselinny.org/ru/event/robotics-with-an-artist">announcement</a></p>
-  </div>
-
-  <div class="project">
-    <div class="project-head">
-      <p class="project-title">Dump Education</p>
-      <p class="project-meta">2024</p>
-    </div>
-    <img class="project-img" src="img/dump-education.jpg" alt="Dump Education course poster" width="453" height="640">
-    <p class="project-desc">Educational project on contemporary art and new media, co-organized in Almaty. Courses: Curator's School, Intro to Creative Coding, History of contemporary art in Central Asia. 7 courses, 100+ students.</p>
-    <p class="project-links"><a href="https://instagram.com/dump_education">instagram</a></p>
-  </div>
-
-  <div class="project">
-    <div class="project-head">
-      <p class="project-title">Technovation Girls Kazakhstan</p>
-      <p class="project-meta">2024</p>
-    </div>
-    <p class="project-desc">Mentored teams of young women through project-based tech research.</p>
-  </div>
-
-  <div class="project">
-    <div class="project-head">
-      <p class="project-title">Urbanitarium</p>
-      <p class="project-meta">2023</p>
-    </div>
-    <p class="project-desc">Course on urban ecology for teenagers.</p>
-    <p class="project-links"><a href="https://www.instagram.com/urbanitarium.kz/">instagram</a></p>
-  </div>
-
-  <div class="project">
-    <div class="project-head">
-      <p class="project-title">Ecological Robotics</p>
-      <p class="project-meta">2021</p>
-    </div>
-    <img class="project-img" src="img/ecological-robotics.jpg" alt="Ecological Robotics workshop" width="479" height="640">
-    <p class="project-desc">Two-day workshops for teenagers where they investigate local environmental problems and develop speculative robotic solutions. Held in rural Dagestan and Almaty.</p>
-  </div>
-
-  <p class="section-label" id="engineering">Engineering</p>
-
-  <div class="project">
-    <div class="project-head">
-      <p class="project-title">Yango Maps</p>
-      <p class="project-meta">2020</p>
-    </div>
-    <p class="project-desc">Data science lead at Yandex Qazaqstan — ML features and analytics pipelines in Yandex Maps.</p>
-  </div>
-
-  <div class="project">
-    <div class="project-head">
-      <p class="project-title">UrbanLogiq</p>
-      <p class="project-meta">2017</p>
-    </div>
-    <img class="project-img" src="img/urbanlogiq.jpg" alt="Urban analytics map of Vancouver" width="640" height="447">
-    <p class="project-desc">Data platform for city governments — pipelines, backend, product. As manager and data scientist, ran commercial big-data projects for urban planning — road incidents, micromobility, public transport, economic development — for San Jose, Vancouver, Toronto, Tashkent, Bishkek and Almaty.</p>
-  </div>
-
-  <div class="project">
-    <div class="project-head">
-      <p class="project-title">UrtheCast</p>
-      <p class="project-meta">2014</p>
-    </div>
-    <img class="project-img" src="img/urthecast.jpg" alt="Student CubeSat team: Let's build a satellite" width="640" height="581">
-    <p class="project-desc">Flight/ground software for an Earth-imaging satellite. Founded a student CubeSat team.</p>
-  </div>
-
-  <footer>
-    <a href="mailto:timnosov@gmail.com">timnosov@gmail.com</a>
-  </footer>
-
+  <footer><a href="mailto:timnosov@gmail.com">timnosov@gmail.com</a></footer>
 </div>
-
 </body>
 </html>
