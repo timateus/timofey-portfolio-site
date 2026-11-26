@@ -15,35 +15,42 @@
   body { font-family:'IBM Plex Mono','Courier New',monospace; font-size:13px; line-height:1.6; -webkit-font-smoothing:antialiased; }
   .wrap { max-width:640px; margin:0 auto; padding:90px 24px 120px; }
   .label { margin:0 0 28px; font-size:11.5px; font-weight:600; letter-spacing:.04em; text-transform:uppercase; color:var(--pink); }
-  .item { padding:14px 0; }
+  .field { position:relative; height:max(560px, 78vh); }
+  .item { position:absolute; width:min(260px, 44vw); }
+  .i1 { left:6%;  top:4%; }
+  .i2 { left:52%; top:22%; }
+  .i3 { left:14%; top:52%; }
+  .i4 { left:58%; top:70%; }
   .item a { font-size:14px; font-weight:700; color:var(--ink); text-decoration:none; }
   .item a:hover { color:var(--pink); }
   .item p { margin:4px 0 0; max-width:58ch; color:#333; }
-  footer { margin-top:72px; font-size:12px; color:var(--gray); }
+  footer { margin-top:24px; font-size:12px; color:var(--gray); }
   footer a { color:var(--ink); text-decoration:none; border-bottom:1px solid #ececec; }
   footer a:hover { color:var(--pink); border-bottom-color:var(--pink); }
-  @media (max-width:520px) { .wrap { padding:56px 18px 80px; } }
+  @media (max-width:520px) { .wrap { padding:56px 18px 80px; } .field { height:max(520px, 80vh); } .item { width:52vw; } .i1{left:0} .i2{left:40%} .i3{left:4%} .i4{left:38%} }
 </style>
 </head>
 <body>
 <div class="wrap">
   <p class="label">Timofey Nosov</p>
 
-  <div class="item">
-    <a href="https://invision.timnosov.com">invision.timnosov.com</a>
+  <div class="field">
+  <div class="item i1">
+    <a href="https://invision.timnosov.com">invision</a>
     <p>Interactive 3D terrain maps for a design-thinking course on water in Central Asia.</p>
   </div>
-  <div class="item">
-    <a href="https://water3d.timnosov.com">water3d.timnosov.com</a>
+  <div class="item i2">
+    <a href="https://water3d.timnosov.com">water3d</a>
     <p>Interactive 3D data maps of water systems and their ecological change, from the Aral Sea to the Tuyuksu glacier.</p>
   </div>
-  <div class="item">
-    <a href="https://school.timnosov.com">school.timnosov.com</a>
+  <div class="item i3">
+    <a href="https://school.timnosov.com">school</a>
     <p>Online creative engineering course for teenagers: five weeks, five topics, and a project of your own.</p>
   </div>
-  <div class="item">
-    <a href="https://archive.timnosov.com">archive.timnosov.com</a>
+  <div class="item i4">
+    <a href="https://archive.timnosov.com">archive</a>
     <p>Private archive of documents on contemporary art in Central Asia.</p>
+  </div>
   </div>
 
   <footer><a href="mailto:timnosov@gmail.com">timnosov@gmail.com</a></footer>
