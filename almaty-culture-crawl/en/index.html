@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Almaty Culture Crawl</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="../style.css?v=9">
+</head>
+<body>
+
+<nav>
+  <a href="#festival">festival</a>
+  <a href="#map">map</a>
+  <a href="places.html">venues</a>
+  <a href="join.html">join</a>
+  <a href="about.html">about</a>
+  <span class="lang"><a href="../index.html">ru</a> <a href="index.html" aria-current="true">en</a> <a href="../kz/index.html">kz</a></span>
+</nav>
+
+<main>
+  <section id="festival">
+  <p class="date">24–25 April 2027</p>
+  <p class="big">One spring weekend, Almaty’s artist studios and independent spaces open their doors.</p>
+  <div class="venues scatter">
+  <div class="lectors">
+    <div class="lector" style="--x:0.5%;--y:42px">
+      <img src="../img/places/tasbulak.svg" alt="" loading="lazy">
+      <p>Erlan Tasbulak</p>
+      <p class="grey">studio</p>
+    </div>
+    <div class="lector" style="--x:20.1%;--y:29px">
+      <img src="../img/places/kokterek.svg" alt="" loading="lazy">
+      <p>Madina Kokterek</p>
+      <p class="grey">artist’s apartment</p>
+    </div>
+    <div class="lector" style="--x:42.0%;--y:81px">
+      <img src="../img/places/zeinesh.svg" alt="" loading="lazy">
+      <p>Zeinesh apai</p>
+      <p class="grey">artist’s apartment</p>
+    </div>
+    <div class="lector" style="--x:60.9%;--y:16px">
+      <img src="../img/places/sonnaya-glina.svg" alt="" loading="lazy">
+      <p>Sleepy Clay</p>
+      <p class="grey">ceramics studio · up to 15 people at a time</p>
+    </div>
+    <div class="lector" style="--x:83.0%;--y:25px">
+      <img src="../img/places/aksunkar.svg" alt="" loading="lazy">
+      <p>Damir Aksunkar</p>
+      <p class="grey">studio</p>
+    </div>
+    <div class="lector" style="--x:3.4%;--y:237px">
+      <img src="../img/places/zhanbyrbai.svg" alt="" loading="lazy">
+      <p>Tomiris Zhanbyrbai</p>
+      <p class="grey">studio in the artist’s home</p>
+    </div>
+    <div class="lector" style="--x:23.3%;--y:257px">
+      <img src="../img/places/karlygash.svg" alt="" loading="lazy">
+      <p>Inzhu Karlygash</p>
+      <p class="grey">studio</p>
+    </div>
+    <div class="lector" style="--x:41.3%;--y:298px">
+      <img src="../img/places/besterek.svg" alt="" loading="lazy">
+      <p>Sanzhar Besterek</p>
+      <p class="grey">studio</p>
+    </div>
+    <div class="lector" style="--x:64.7%;--y:307px">
+      <img src="../img/places/m404.svg" alt="" loading="lazy">
+      <p>Studio 404</p>
+      <p class="grey">studio</p>
+    </div>
+    <div class="lector" style="--x:82.1%;--y:251px">
+      <img src="../img/places/kumtobe.svg" alt="" loading="lazy">
+      <p>Nurlan Kumtobe</p>
+      <p class="grey">studio · out of town, we go by bus</p>
+    </div>
+    <div class="lector" style="--x:3.7%;--y:490px">
+      <img src="../img/places/abrikos.svg" alt="" loading="lazy">
+      <p>Abrikos Art Center</p>
+      <p class="grey">ceramics</p>
+    </div>
+    <div class="lector" style="--x:21.7%;--y:480px">
+      <img src="../img/places/tysyacha-cherepkov.svg" alt="" loading="lazy">
+      <p>Thousand Shards</p>
+      <p class="grey">mosaic studio</p>
+    </div>
+    <div class="lector" style="--x:42.3%;--y:475px">
+      <img src="../img/places/ai-qumyra.svg" alt="" loading="lazy">
+      <p>Ai Qumyra</p>
+      <p class="grey">ceramics studio</p>
+    </div>
+    <div class="lector" style="--x:64.0%;--y:494px">
+      <img src="../img/places/poltora-keglya.svg" alt="" loading="lazy">
+      <p>Poltora Keglya</p>
+      <p class="grey">graphic design bureau</p>
+    </div>
+    <div class="lector" style="--x:83.7%;--y:488px">
+      <img src="../img/places/almabak.svg" alt="" loading="lazy">
+      <p>Roza Almabak</p>
+      <p class="grey">studio · painting, sketching</p>
+    </div>
+    <div class="lector" style="--x:4.2%;--y:759px">
+      <img src="../img/places/sary-mysyq.svg" alt="" loading="lazy">
+      <p>Sary Mysyq</p>
+      <p class="grey">studio</p>
+    </div>
+    <div class="lector" style="--x:24.4%;--y:767px">
+      <img src="../img/places/anarbag.svg" alt="" loading="lazy">
+      <p>Lyailya Anarbag</p>
+      <p class="grey">studio</p>
+    </div>
+    <div class="lector" style="--x:40.3%;--y:733px">
+      <img src="../img/places/boztorgai.svg" alt="" loading="lazy">
+      <p>Timur Boztorgai</p>
+      <p class="grey">studio</p>
+    </div>
+    <div class="lector" style="--x:62.6%;--y:715px">
+      <img src="../img/places/podsolnukhova.svg" alt="" loading="lazy">
+      <p>Vera Podsolnukhova</p>
+      <p class="grey">ceramics studio</p>
+    </div>
+    <div class="lector" style="--x:85.0%;--y:727px">
+      <img src="../img/places/oblakova.svg" alt="" loading="lazy">
+      <p>Zlata Oblakova</p>
+      <p class="grey">studio · painting</p>
+    </div>
+    <div class="lector" style="--x:2.8%;--y:988px">
+      <img src="../img/places/zabor-7.svg" alt="" loading="lazy">
+      <p>ZABOR 7</p>
+      <p class="grey">shared house of muralists, residencies</p>
+    </div>
+    <div class="lector" style="--x:21.4%;--y:927px">
+      <img src="../img/places/bult-bagy.svg" alt="" loading="lazy">
+      <p>bult bagy</p>
+      <p class="grey">studios and an attic gallery</p>
+    </div>
+    <div class="lector" style="--x:44.0%;--y:975px">
+      <img src="../img/places/kokbori.svg" alt="" loading="lazy">
+      <p>Arman Kokbori</p>
+      <p class="grey">blacksmith’s workshop</p>
+    </div>
+    <div class="lector" style="--x:63.7%;--y:965px">
+      <img src="../img/places/dom17b.svg" alt="" loading="lazy">
+      <p>dom17b</p>
+      <p class="grey">studio and exhibitions</p>
+    </div>
+  </div>
+  </div>
+  </section>
+
+  <section id="map">
+  <h2>map</h2>
+  <div id="venue-map"></div>
+  <p class="grey map-note">locations on the map are approximate for now</p>
+  </section>
+</main>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="../js/places.js?v=2"></script>
+<script src="../js/map.js?v=4"></script>
+<script src="../js/scatter.js?v=8"></script>
+
+</body>
+</html>

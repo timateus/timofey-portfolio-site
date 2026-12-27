@@ -1,0 +1,121 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html { background: #fff; color: #000; }
+
+body {
+  margin: 0;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 14px;
+  line-height: 1.45;
+  padding: 0 20px 20px;
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: inherit; text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+nav { position: sticky; top: 0; z-index: 1; background: #fff; display: flex; flex-wrap: wrap; gap: 4px 20px; padding: 20px 0; margin-bottom: 60px; }
+nav a { color: #767676; }
+nav a[aria-current] { color: #000; }
+
+img { display: block; width: 100%; height: auto; }
+
+.grey { color: #767676; }
+
+/* курсы */
+.course { max-width: 760px; margin-bottom: 64px; display: grid; grid-template-columns: 280px 1fr; gap: 20px; align-items: start; }
+.course:not(:has(img)) { grid-template-columns: 1fr; max-width: 560px; }
+.course img { max-width: 280px; }
+.course p + p { margin-top: 0.6em; }
+
+/* работы */
+.project { margin-bottom: 96px; }
+.project p { max-width: 560px; margin-bottom: 12px; }
+.works {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, 200px);
+  gap: 20px;
+}
+.works img { aspect-ratio: 3 / 4; object-fit: cover; }
+
+/* лекторы */
+.lectors {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 64px 20px;
+}
+.lector img, .lector .nophoto { width: 72px; height: 72px; object-fit: cover; margin-bottom: 12px; }
+.lector .nophoto { background: #f0f0f0; }
+.lector p + p { margin-top: 0.6em; }
+
+/* о нас */
+.about { max-width: 560px; }
+.about p + p { margin-top: 1em; }
+.about .contacts { margin-top: 48px; }
+.project ul { list-style: none; max-width: 560px; margin-bottom: 16px; color: #767676; }
+.course img, .works img, .works video { display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover; }
+#soon .course { margin-bottom: 40px; }
+
+@media (max-width: 640px) {
+  .course { grid-template-columns: 1fr; gap: 12px; margin-bottom: 80px; }
+}
+
+html { scroll-behavior: smooth; }
+main > section { scroll-margin-top: 80px; }
+h2 { font-size: inherit; font-weight: normal; color: #767676; margin-bottom: 32px; }
+@media (max-width: 640px) { main > section { scroll-margin-top: 140px; } }
+main > section + section { margin-top: 160px; }
+
+/* площадки */
+.places { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 40px 20px; max-width: 1040px; }
+.place p + p { margin-top: 0.4em; }
+.map { max-width: 760px; aspect-ratio: 16 / 9; background: #f0f0f0; display: flex; align-items: flex-end; padding: 16px; }
+.big { font-size: 32px; line-height: 1.15; letter-spacing: -0.01em; max-width: 760px; }
+@media (max-width: 640px) { .big { font-size: 24px; } }
+.map .grey { color: #595959; }
+.venues { margin-top: 96px; }
+.lector img { background: #f0f0f0; }
+
+/* площадки вразброс, как на карте */
+.venues.scatter .lectors { display: block; position: relative; height: 1260px; max-width: none; margin-right: 170px; }
+.venues.scatter .lector { position: absolute; left: var(--x); top: var(--y); width: 170px; }
+@media (max-width: 900px) {
+  .venues.scatter .lectors { display: grid; height: auto; margin-right: 0; }
+  .venues.scatter .lector { position: static; width: auto; }
+}
+
+.date { font-size: clamp(44px, 8vw, 128px); line-height: 0.95; letter-spacing: -0.02em; font-weight: 400; font-family: "Medeo Pixel", "Helvetica Neue", Helvetica, Arial, sans-serif; font-variation-settings: "ELSH" 20; color: #00c853; margin-bottom: 48px; text-align: right; }
+
+/* карта площадок */
+#venue-map { height: 75vh; min-height: 420px; background: #f4f4f2; }
+.map-note { margin-top: 12px; }
+.pin img { width: 32px; height: 32px; object-fit: cover; display: block; box-shadow: 0 0 0 2px #fff; }
+.pin:hover { z-index: 1000 !important; }
+.leaflet-container { font: inherit; }
+.leaflet-popup-content-wrapper, .leaflet-popup-tip { border-radius: 0; box-shadow: none; border: 1px solid #ddd; }
+.leaflet-popup-content { margin: 10px 14px; font-size: 14px; line-height: 1.45; }
+.leaflet-popup-content p { margin: 0; }
+.leaflet-popup-content p + p { margin-top: 0.2em; }
+
+/* переключатель языков */
+nav .lang { margin-left: auto; display: flex; gap: 10px; }
+
+/* первый экран: всё вразброс (класс .field ставит js/scatter.js) */
+#festival.field { position: relative; }
+#festival.field .venues, #festival.field .lectors { display: contents; }
+#festival.field .date, #festival.field .big, #festival.field .lector { position: absolute; margin: 0; }
+#festival.field .date { white-space: nowrap; text-align: left; padding: 0; }
+#festival.field .lector { width: 170px; }
+@media (max-width: 640px) { #festival.field .lector { width: 140px; } #festival.field .date { white-space: normal; max-width: 100%; } }
+
+/* Medeo (DNF Studio для prtner.ai, OFL 1.1 — fonts/medeo/OFL.txt) */
+@font-face { font-family: "Medeo Pixel"; src: url("fonts/medeo/MedeoPixelVariable.woff") format("woff"); font-weight: 400; font-style: normal; font-display: swap; }
+
+/* атомы и связи на первом экране */
+#festival.field .links { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; overflow: visible; }
+#festival.field .links line { stroke: currentColor; stroke-width: 1.5; }
+#festival.field .lector { will-change: transform; }
+#festival.field .lector img { position: relative; z-index: 1; }
+/* площадки проплывают за датой и абзацем */
+#festival.field .date, #festival.field .big { z-index: 2; pointer-events: none; }
+#festival.field .lector { z-index: 0; }
